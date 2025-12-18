@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AUREA — Bakery</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bakery-page">
+
+<header class="nav">
+  <div class="nav-center">AUREA</div>
+  <nav class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="cafe.html">Café</a>
+    <a href="menu.html">Menu</a>
+    <span class="lang">EN | ID</span>
+  </nav>
+</header>
+
+<!-- HERO BAKERY -->
+<section class="bakery-hero">
+  <div class="bakery-hero-inner">
+    <h1 class="logo">AUREA</h1>
+    <p class="tagline">The Art of Sweet Perfection</p>
+    <a href="#menu" class="btn btn-gold">Explore Bakery</a>
+  </div>
+</section>
+
+    <main class="right-menu" id="menu">
+      <header class="menu-header">
+        <div class="category-tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-target="pastry">Pastry Delights</button>
+          <button role="tab" aria-selected="true" data-target="bread">Artisan Bread</button>
+          <button role="tab" aria-selected="true" data-target="cakes">Signature Cakes</button>
+          <button role="tab" aria-selected="true" data-target="cookies">Cookies & Bites</button>
+        </div>
+      </header>
+
+      <section class="category" id="pastry" data-cat>
+        <h2 class="bakery-category">Pastry Delights</h2>
+        <div class="bakery-grid">
+          <article class="menu-item">
+            <img src="assets/images/bakery/aureacroissant.jpg" alt="Aurea Signature Croissant">
+            <h3>Aurea Signature Croissant</h3>
+            <p>A buttery croissant with perfectly flaky layers and a rich premium aroma.</p>
+          </article>
+          <article class="menu-item">
+            <img src="assets/images/bakery/Honey Glazed Danish.jpg" alt="Honey Glazed Danish">
+            <h3>Honey Glazed Danish</h3>
+            <p>A layered Danish with natural honey glaze for gentle refined sweetness.</p>
+          </article>
+          <article class="menu-item">
+            <img src="assets/images/bakery/caramel tarlet.jpg" alt="Caramel Pecan Tarlet">
+            <h3>Caramel Pecan Tarlet</h3>
+            <p>A crisp tartlet shell filled with smooth caramel and roasted pecans for a warm, nutty finish.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="category hidden" id="bread" data-cat>
+        <h2 class="bakery-category">Artisan Bread</h2>
+        <div class="bakery-grid">
+          <article class="menu-item">
+            <img src="assets/images/bakery/sourdough.jpg" alt="Ham & Cheese Sourdough Bread">
+            <h3>Ham & Cheese Sourdough Bread</h3>
+            <p>Toasted sourdough filled with premium ham and melted cheddar, with a touch of Dijon mustard. Perfectly savory and satisfying.</p>
+          </article>
+          <article class="menu-item">
+            <img src="assets/images/bakery/baguette chicken.jpg" alt="Spicy Chicken Baguette">
+            <h3>Spicy Chicken Baguette</h3>
+            <p>Crispy baguette with spicy grilled chicken, fresh lettuce, pickles, and aioli sauce.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="category hidden" id="cakes" data-cat>
+        <h2 class="bakery-category">Signature Cakes</h2>
+        <div class="bakery-grid">
+          <article class="menu-item">
+            <img src="assets/images/bakery/Signature Cake.jpg" alt="Gold Silk Praline Cake">
+            <h3>Gold Silk Praline Cake</h3>
+            <p>A refined signature entremet with layers of soft almond sponge, silky praline cream, and a hazelnut crunch praline center. Finished with a glossy golden chocolate glaze and delicate honey caramel ribbons.
+Rich, elegant, and smooth — the true definition of Aurea luxury.
+</p>
+          </article>
+          <article class="menu-item">
+            <img src="assets/images/bakery/Aurea Velvet Cake.jpeg" alt="Aurea Velvet Berry Entremet">
+            <h3>Aurea Velvet Berry Entremet</h3>
+            <p>Delicate soft vanilla sponge layered with luscious cream cheese mousse, finished with a vibrant berry compote and a mirror-like berry glaze. A refined and indulgent centerpiece for any occasion.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="category hidden" id="cookies" data-cat>
+        <h2 class="bakery-category">Cookies and Bites</h2>
+        <div class="bakery-grid">
+          <article class="menu-item">
+            <img src="assets/images/bakery/Salted caramel cookies.jpg" alt="Salted Caramel Pretzel Cookie">
+            <h3>Salted Caramel Pretzel Cookie</h3>
+            <p>Chewy cookie with caramel swirls and crunchy pretzel pieces, finished with a sprinkle of sea salt.</p>
+          </article>
+          <article class="menu-item">
+            <img src="assets/images/bakery/Cinnamon dough.jpeg" alt="Cinnamon Sugar Dough">
+            <h3>Cinnamon Sugar Dough</h3>
+            <p>Soft, pillowy dough rolled in fragrant cinnamon sugar—simple, warm, and irresistible.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+ <footer class="site-footer">
+  <p>© AUREA 2025</p>
+</footer>
+
+</body>
