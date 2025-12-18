@@ -1,0 +1,676 @@
+/* =====================================================
+   AUREA — FINAL CLEAN STYLE (CORRECTED)
+===================================================== */
+
+/* ---------- ROOT ---------- */
+:root{
+  --black:#0b0b0b;
+  --gold:#d4af37;
+  --text-light:#e6e6e6;
+  --muted:#b8b8b8;
+}
+
+/* ---------- RESET ---------- */
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  padding:0;
+  font-family:"Inter", sans-serif;
+  background:var(--black);
+  color:var(--text-light);
+}
+
+h1, h2, h3, .logo{
+  font-family:"Playfair Display", serif;
+}
+
+/* ---------- NAV ---------- */
+.nav{
+  position:sticky;
+  top:0;
+  z-index:50;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 40px;
+  background:rgba(0,0,0,0.75);
+  backdrop-filter:blur(6px);
+}
+
+.nav .nav-center{
+  font-size:22px;
+  letter-spacing:4px;
+  color:var(--gold);
+}
+
+.nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:18px;
+  font-size:14px;
+  letter-spacing:1px;
+}
+
+/* ---------- HERO LANDING (HOME) ---------- */
+/* HERO SLIDER — SLIDE */
+.hero-landing{
+  min-height:100vh;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.35),
+      rgba(0,0,0,0.6)
+    ),
+    url("../images/hero/hero-main.jpg") center / cover no-repeat;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+
+
+/* ---------- ABOUT (HOME PREVIEW) ---------- */
+.intro-image{
+  min-height:90vh;
+  background:url("../images/about/about-bg.jpg") center / cover no-repeat;
+  display:flex;
+  align-items:center;
+}
+
+.intro-overlay{
+  width:100%;
+  background:rgba(0,0,0,0.45);
+  padding:120px 10%;
+}
+
+.about-wrap{
+  max-width:620px;
+}
+
+.about-eyebrow{
+  font-size:13px;
+  letter-spacing:3px;
+  color:var(--gold);
+  margin-bottom:16px;
+  display:block;
+}
+
+.about-wrap h2{
+  font-size:52px;
+  margin-bottom:26px;
+  color:#f6e7c6;
+}
+
+.about-lead{
+  font-size:20px;
+  margin-bottom:22px;
+}
+
+.about-wrap p{
+  font-size:16px;
+  line-height:1.75;
+  margin-bottom:32px;
+}
+
+.about-link{
+  font-size:14px;
+  letter-spacing:1.5px;
+  color:var(--gold);
+  text-decoration:none;
+  border-bottom:1px solid var(--gold);
+}
+
+/* ---------- MENU GRID ---------- */
+.menu-full{
+  max-width:1200px;
+  margin:120px auto 80px;
+  padding:0 8%;
+}
+
+.menu-section{
+  margin-bottom:80px;
+}
+
+.menu-section h2{
+  font-size:36px;
+  color:var(--gold);
+  margin-bottom:30px;
+}
+
+.menu-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:24px;
+  list-style:none;
+  padding:0;
+}
+
+.menu-list li{
+  background:#111;
+  padding:22px;
+  border-radius:14px;
+  border:1px solid rgba(212,175,55,0.18);
+  transition:.25s ease;
+}
+
+.menu-list li:hover{
+  transform:translateY(-6px);
+}
+
+.menu-list li img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:12px;
+}
+
+.menu-list strong{
+  display:block;
+  font-size:18px;
+  margin-bottom:8px;
+}
+
+.menu-desc{
+  font-size:14px;
+  color:#cfcfcf;
+}
+
+/* ---------- ABOUT PAGE ---------- */
+.about-hero{
+  height:90vh;
+  background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.65)),
+    url("../images/hero/about-hero.jpg") center / cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.about-hero h1{
+  font-size:80px;
+  color:var(--gold);
+}
+
+/* ---------- CONTACT ---------- */
+.contact-simple{
+  max-width:1000px;
+  margin:140px auto;
+  padding:0 8%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+}
+
+.contact-text h1{
+  font-size:48px;
+  color:var(--gold);
+  margin-bottom:24px;
+}
+
+.contact-form-minimal input,
+.contact-form-minimal textarea{
+  width:100%;
+  background:transparent;
+  border:none;
+  border-bottom:1px solid rgba(255,255,255,.3);
+  padding:10px 4px;
+  margin-bottom:26px;
+  color:#fff;
+}
+
+.contact-form-minimal button{
+  background:none;
+  border:none;
+  padding:8px 0;
+  color:var(--gold);
+  font-size:14px;
+  letter-spacing:1.5px;
+  cursor:pointer;
+  font-family:"Playfair Display", serif;
+}
+
+.contact-form-minimal input,
+.contact-form-minimal textarea,
+.contact-form-minimal button{
+  font-family:"Playfair Display", serif;
+  font-size:14px;
+}
+
+.contact-form-minimal button:hover{
+  opacity:0.75;
+}
+
+.membership-simple{
+  position: relative;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.7)
+    ),
+    url("../images/membership/membership-bg.jpg")
+    center / cover no-repeat;
+
+  background-attachment: fixed;
+}
+
+
+/* ---------- FOOTER ---------- */
+.site-footer{
+  padding:40px 8%;
+  border-top:1px solid rgba(255,255,255,.08);
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:900px){
+  .logo{font-size:56px;}
+  .contact-simple,
+  .membership-simple{
+    grid-template-columns:1fr;
+    gap:60px;
+  }
+}
+
+@media(max-width:600px){
+  .nav{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+/* =====================================================
+   MEMBERSHIP — SPLIT EDITORIAL (COMO STYLE)
+===================================================== */
+
+.membership-split{
+  min-height:90vh;
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  background:#0b0b0b;
+}
+
+/* LEFT IMAGE */
+.membership-image{
+  background:
+    linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.45)),
+    url("../images/membership/membership-bg.jpg")
+    center / cover no-repeat;
+}
+
+/* RIGHT CONTENT */
+.membership-content{
+  padding:120px 10%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  color:#fff;
+}
+
+.membership-eyebrow{
+  font-size:13px;
+  letter-spacing:3px;
+  color:var(--gold);
+  margin-bottom:18px;
+}
+
+.membership-content h2{
+  font-size:46px;
+  line-height:1.15;
+  margin-bottom:26px;
+  color:#f6e7c6;
+}
+
+.membership-lead{
+  font-size:18px;
+  line-height:1.7;
+  margin-bottom:22px;
+  opacity:0.95;
+}
+
+.membership-content p{
+  font-size:15px;
+  line-height:1.8;
+  opacity:0.85;
+  margin-bottom:32px;
+  max-width:460px;
+}
+
+.membership-link{
+  font-size:14px;
+  letter-spacing:1.5px;
+  text-decoration:none;
+  color:var(--gold);
+  border-bottom:1px solid var(--gold);
+  padding-bottom:4px;
+  width:fit-content;
+}
+
+/* MOBILE */
+@media (max-width:900px){
+  .membership-split{
+    grid-template-columns:1fr;
+  }
+
+  .membership-image{
+    min-height:50vh;
+  }
+
+  .membership-content{
+    padding:80px 8%;
+  }
+}
+/* =====================================================
+   MEMBERSHIP — IMAGE BACKGROUND ENHANCEMENT
+   (NO LAYOUT CHANGE)
+===================================================== */
+
+.membership-simple{
+  position: relative;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.7)
+    ),
+    url("../images/membership/membership-bg.jpg")
+    center / cover no-repeat;
+}
+.membership-text h1,
+.membership-lead{
+  text-shadow: 0 12px 30px rgba(0,0,0,.45);
+}
+/* === MEMBERSHIP CTA HOVER EFFECT === */
+
+.membership-cta{
+  position: relative;
+}
+
+.membership-cta::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:1px;
+  background:var(--gold);
+  transition:width .35s ease;
+}
+
+.membership-cta:hover::after{
+  width:100%;
+}
+
+/* === MEMBERSHIP EDITORIAL LIGHT BLOCK === */
+
+.membership-text{
+  background:rgba(0,0,0,0.55);
+  padding:56px 60px;
+  border-radius:14px;
+  backdrop-filter:blur(6px);
+}
+
+/* =====================================================
+   BAKERY PAGE — CLEAN PRODUCT STYLE (JAWARA)
+===================================================== */
+
+.bakery-page{
+  background:#fafafa;
+  color:#222;
+}
+
+/* RIGHT SIDE */
+.bakery-page .right-menu{
+  background:#fafafa;
+  padding:56px 64px;
+}
+
+/* CATEGORY TITLE */
+.bakery-page .category h2{
+  font-size:22px;
+  margin-bottom:24px;
+  color:#111;
+  font-family:"Playfair Display", serif;
+}
+
+/* GRID */
+.bakery-page .items-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:28px;
+}
+
+/* CARD */
+.bakery-page .menu-item{
+  background:#fff;
+  border-radius:14px;
+  padding:0;
+  border:none;
+  box-shadow:none;
+}
+
+/* IMAGE */
+.bakery-page .menu-item img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:14px;
+  margin-bottom:12px;
+}
+
+/* TEXT */
+.bakery-page .menu-item h3{
+  font-size:15px;
+  margin:4px 0;
+  color:#111;
+}
+
+.bakery-page .menu-item p{
+  font-size:13px;
+  line-height:1.6;
+  color:#555;
+}
+
+/* NO DRAMA HOVER */
+.bakery-page .menu-item:hover{
+  transform:none;
+  box-shadow:none;
+}
+
+/* BUTTON CLEAN */
+.bakery-page .btn,
+.bakery-page .btn-gold{
+  background:#111;
+  color:#fff;
+  border-radius:22px;
+  padding:10px 22px;
+  font-size:13px;
+}
+/* =====================================================
+   BAKERY — FULLSCREEN HERO (CENTERED & MOVING)
+===================================================== */
+
+.bakery-hero{
+  height:100vh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  overflow:hidden;
+
+  background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.65)),
+    url("../images/bakery/bakery-hero.jpg") center / cover no-repeat;
+
+  animation: slowZoom 18s ease-in-out infinite;
+}
+
+@keyframes slowZoom{
+  0%{ background-size:100%; }
+  50%{ background-size:110%; }
+  100%{ background-size:100%; }
+}
+.bakery-hero-inner{
+  z-index:2;
+  color:#fff;
+}
+
+.bakery-hero .logo{
+  font-size:88px;
+  letter-spacing:6px;
+  color:var(--gold);
+  margin-bottom:12px;
+}
+
+.bakery-hero .tagline{
+  font-size:18px;
+  opacity:0.9;
+  margin-bottom:32px;
+}
+
+.bakery-hero .btn{
+  padding:14px 30px;
+  border-radius:28px;
+  font-size:14px;
+}
+/* =====================================================
+   BAKERY HERO — FULLSCREEN CLEAN
+===================================================== */
+
+.bakery-hero{
+  height:100vh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,.55),
+      rgba(0,0,0,.75)
+    ),
+    url("../images/bakery/bakery-hero.jpg") center / cover no-repeat;
+
+  background-attachment: fixed;
+}
+
+.bakery-hero-inner{
+  z-index:2;
+}
+
+.bakery-hero .logo{
+  font-size:96px;
+  letter-spacing:8px;
+  color:var(--gold);
+}
+
+.bakery-hero .tagline{
+  font-size:20px;
+  margin-bottom:32px;
+}
+
+.bakery-hero .btn-gold{
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  padding:14px 36px;
+  letter-spacing:2px;
+  transition:.3s ease;
+}
+
+.bakery-hero .btn-gold:hover{
+  background:var(--gold);
+  color:#000;
+}
+
+/* Scroll hint */
+.scroll-indicator{
+  position:absolute;
+  bottom:40px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:12px;
+  letter-spacing:2px;
+  opacity:.7;
+}
+
+.scroll-indicator::after{
+  content:"↓";
+  display:block;
+  margin-top:6px;
+  animation:scrollDown 1.8s infinite;
+}
+
+@keyframes scrollDown{
+  0%{ transform:translateY(0); opacity:.6; }
+  50%{ transform:translateY(10px); opacity:1; }
+  100%{ transform:translateY(0); opacity:.6; }
+}
+/* =====================================================
+   BAKERY MENU — CLEAN & PREMIUM (JAWARA STYLE)
+===================================================== */
+
+.bakery-menu{
+  background:#faf8f4;
+  color:#111;
+  padding:120px 8%;
+}
+
+.bakery-section{
+  margin-bottom:100px;
+}
+
+.bakery-category{
+  font-size:36px;
+  font-family:"Playfair Display", serif;
+  margin-bottom:40px;
+  color:#1a1a1a;
+}
+
+/* GRID */
+.bakery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));
+  gap:40px;
+}
+
+/* CARD */
+.menu-item{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  transition:.35s ease;
+}
+
+.menu-item:hover{
+  transform:translateY(-8px);
+}
+
+/* IMAGE */
+.menu-item img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+/* TEXT */
+.menu-item h3{
+  font-size:18px;
+  margin:18px 18px 8px;
+  color:#111;
+}
+
+.menu-item p{
+  font-size:14px;
+  line-height:1.6;
+  color:#555;
+  margin:0 18px 22px;
+}
+
+
